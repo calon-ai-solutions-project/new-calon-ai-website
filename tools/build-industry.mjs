@@ -176,7 +176,7 @@ function build(page) {
 
   const crumbs = [['Home', '/'], [page.name, href]];
   const jsonld = [
-    { '@type': ['Organization', 'ProfessionalService'], '@id': SITE + '/#org', name: 'Calon AI', url: SITE + '/', telephone: '+44 3301 332508', logo: SITE + '/assets/logo-square.png' },
+    { '@type': ['Organization', 'ProfessionalService'], '@id': SITE + '/#org', name: 'Calon AI', url: SITE + '/', telephone: '+44 7404 458109', logo: SITE + '/assets/logo-square.png' },
     { '@type': 'WebPage', '@id': canonical, url: canonical, name: title, ...(description ? { description } : {}), inLanguage: 'en-GB', about: page.name.replace(/&amp;/g, '&'), publisher: { '@id': SITE + '/#org' } },
     { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([n, h], i) => ({ '@type': 'ListItem', position: i + 1, name: n.replace(/&amp;/g, '&'), item: SITE + h })) },
   ];

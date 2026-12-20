@@ -37,7 +37,7 @@ export const FOOTER_HTML = `<footer class="ftr">
       <a class="brand" href="/" style="margin-bottom:14px"><span class="m"><img src="/assets/calon-mark.png" alt="" width="30" height="30"></span>Calon <b>AI</b></a>
       <p>Calon AI is a Welsh operational AI and automation consultancy for founder-led service businesses across the UK.</p>
       <address>Ty Merlin, Caerphilly Business Park, Van Road, Caerphilly, Wales CF83 3GS<br>Lower Brecon Building, University of South Wales, Llantwit Road, Treforest, Pontypridd CF37 1DL</address>
-      <p><a href="tel:+443301332508" style="display:inline">03301 332 508</a> &middot; <!--email_off--><a href="mailto:contact@calonaisolutions.com" style="display:inline">contact@calonaisolutions.com</a><!--/email_off--></p>
+      <p><a href="tel:+447404458109" style="display:inline">07404 458109</a> &middot; <!--email_off--><a href="mailto:contact@calonaisolutions.com" style="display:inline">contact@calonaisolutions.com</a><!--/email_off--></p>
     </div>
     <div><h2>Industries</h2>${FOOTER_INDUSTRIES}</div>
     <div><h2>Company</h2><a href="/about">About us</a><a href="/proof">Case studies</a><a href="/ai-brain">The AI Brain</a><a href="/resources">Resources</a><a href="/contact">Contact</a></div>
