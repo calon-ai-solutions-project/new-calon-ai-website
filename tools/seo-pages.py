@@ -10,7 +10,7 @@ ORG_ID = SITE + '/#org'
 
 ORG_MIN = {"@type": ["Organization", "ProfessionalService"], "@id": ORG_ID, "name": "Calon AI",
            "legalName": "CALON AI SOLUTIONS LIMITED", "url": SITE + "/", "logo": SITE + "/assets/logo-square.png",
-           "telephone": "+44 3301 332508", "email": "contact@calonaisolutions.com"}
+           "telephone": "+44 7404 458109", "email": "contact@calonaisolutions.com"}
 
 def esc(s): return html.escape(s, quote=True)
 
@@ -106,7 +106,7 @@ OTHER = {
         desc="Meet the founders of Calon AI, an operational AI consultancy in Caerphilly, Wales. ICO registered, fully insured and working across the UK.",
         canon="/about", kind="AboutPage", crumb="About"),
     'contact': dict(title="Contact Calon AI | Book a 15-Minute Operational Review",
-        desc="Book a 15-minute call with Calon AI. No deck, no pitch. Call 03301 332 508 or email contact@calonaisolutions.com.",
+        desc="Book a 15-minute call with Calon AI. No deck, no pitch. Call 07404 458109 or email contact@calonaisolutions.com.",
         canon="/contact", kind="ContactPage", crumb="Contact"),
     'proof': dict(title="AI Automation Case Studies | Calon AI",
         desc="Case studies from fire and security, heating, renewables and training firms that recovered time, margin and revenue with Calon AI.",
